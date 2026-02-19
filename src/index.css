@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1a1a1a 0%, #000 80%);
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+.appContainer {
+  padding: 60px 40px; 
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+h1 {
+  text-align: center;
+  font-size: 3rem;
+  color: #ffe81f;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  text-shadow:
+    0 0 5px #ffe81f,
+    0 0 10px #ffe81f,
+    0 0 20px #ffae00;
+  margin-bottom: 50px;
+}
+
+.characterGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px; 
+  padding: 16px;
+}
+
+.mainContainer {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mainContainer:hover {
+  transform: translateY(-5px);
+}
+
+.mainContainer:nth-child(3n+1) {
+  border: 2px solid #00f7ff;
+  box-shadow:
+    0 0 10px #00f7ff,
+    0 0 20px #00f7ff,
+    0 0 30px #00f7ff;
+}
+
+.mainContainer:nth-child(3n+2) {
+  border: 2px solid #ff2b2b;
+  box-shadow:
+    0 0 10px #ff2b2b,
+    0 0 20px #ff2b2b,
+    0 0 30px #ff2b2b;
+}
+
+.mainContainer:nth-child(3n+3) {
+  border: 2px solid #39ff14;
+  box-shadow:
+    0 0 10px #39ff14,
+    0 0 20px #39ff14,
+    0 0 30px #39ff14;
+}
+
+.mainContainer:nth-child(3n+1) h2,
+.mainContainer:nth-child(3N+1) p {
+  color: #00f7ff;
+  
+}
+
+.mainContainer:nth-child(3n+2) h2,
+.mainContainer:nth-child(3n+2) p {
+  color: #ff2b2b;
+  
+}
+
+.mainContainer:nth-child(3n+3) h2,
+.mainContainer:nth-child(3n+3) p {
+  color: #39ff14;
+  
+}
+
+.characterDataContainer h2 {
+  margin-bottom: 10px;
+}
+
+.characterDataContainer p {
+  margin: 5px 0;
+}
+
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+  margin-top: 60px; 
+  margin-bottom: 20px; 
+  padding: 16px;
+}
+
+button {
+  padding: 14px 36px;
+  font-size: 16px;
+  background: black;
+  color: #ffe81f;
+  border: 2px solid #ffe81f;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  box-shadow:
+    0 0 5px #ffe81f,
+    0 0 10px #ffe81f,
+    0 0 20px #ffe81f;
+}
+
+button:hover {
+  background: #ffe81f;
+  color: black;
+  box-shadow:
+    0 0 15px #ffe81f,
+    0 0 30px #ffe81f;
+}
+
+p {
+  text-align: center;
+  margin-top: 20px;
+}
